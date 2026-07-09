@@ -13,23 +13,24 @@ Work top to bottom within each track.
 | # | Playlist | Channel | Level | Videos | Tracker |
 |:-:|----------|---------|-------|:------:|---------|
 | 1 | 🧱 System Design Basics | Hello Interview | 🟢 Beginner | 10 | [Open](01_SYSTEM_DESIGN_BASICS.md) |
-| 2 | 🎯 Systems Design Interview: 0 to 1 (Ex-Google SWE) | Jordan has no life | 🟢→🟡 Beginner–Intermediate | 51 | [Open](02_SYSTEM_DESIGN_0_TO_1.md) |
-| 3 | 🤿 System Design Deep Dives (Ex-Meta) | Hello Interview | 🟡 Intermediate | 15 | [Open](03_SYSTEM_DESIGN_DEEP_DIVES.md) |
-| 4 | 🛰️ Distributed Systems Deep Dives | Jordan has no life | 🔴 Advanced | 49 | [Open](04_DISTRIBUTED_SYSTEMS_DEEP_DIVES.md) |
-| 5 | 🏗️ System Design Walkthroughs (apply it) | Hello Interview | 🔴 Advanced | 18 | [Open](05_SYSTEM_DESIGN_WALKTHROUGHS.md) |
+| 2 | 🚀 System Design (crash course, concepts & patterns) | Piyush Garg | 🟢→🟡 Beginner–Intermediate | 14 | [Open](02_SYSTEM_DESIGN_PIYUSH_GARG.md) |
+| 3 | 🎯 Systems Design Interview: 0 to 1 (Ex-Google SWE) | Jordan has no life | 🟢→🟡 Beginner–Intermediate | 51 | [Open](03_SYSTEM_DESIGN_0_TO_1.md) |
+| 4 | 🤿 System Design Deep Dives (Ex-Meta) | Hello Interview | 🟡 Intermediate | 15 | [Open](04_SYSTEM_DESIGN_DEEP_DIVES.md) |
+| 5 | 🛰️ Distributed Systems Deep Dives | Jordan has no life | 🔴 Advanced | 49 | [Open](05_DISTRIBUTED_SYSTEMS_DEEP_DIVES.md) |
+| 6 | 🏗️ System Design Walkthroughs (apply it) | Hello Interview | 🔴 Advanced | 18 | [Open](06_SYSTEM_DESIGN_WALKTHROUGHS.md) |
 
 ## 🧩 Track 2 — Low-Level / Object-Oriented Design (beginner → advanced)
 
 | # | Playlist | Channel | Level | Videos | Tracker |
 |:-:|----------|---------|-------|:------:|---------|
-| 6 | 🎓 Low Level Design (Google SWE) | Jordan has no life | 🟢 Beginner | 6 | [Open](06_LOW_LEVEL_DESIGN_GOOGLE_SWE.md) |
-| 7 | 🧩 Low-Level Design Breakdowns (Ex-Meta) | Hello Interview | 🟡→🔴 Intermediate–Advanced | 5 | [Open](07_LOW_LEVEL_DESIGN_BREAKDOWNS.md) |
+| 7 | 🎓 Low Level Design (Google SWE) | Jordan has no life | 🟢 Beginner | 6 | [Open](07_LOW_LEVEL_DESIGN_GOOGLE_SWE.md) |
+| 8 | 🧩 Low-Level Design Breakdowns (Ex-Meta) | Hello Interview | 🟡→🔴 Intermediate–Advanced | 5 | [Open](08_LOW_LEVEL_DESIGN_BREAKDOWNS.md) |
 
 ---
 
-**🧮 Grand total:** 154 videos across 7 playlists.
+**🧮 Grand total:** 168 videos across 8 playlists.
 
-**🗺️ Suggested order:** Basics → 0 to 1 → Deep Dives → Distributed Systems → Walkthroughs, then the Low-Level Design track alongside.
+**🗺️ Suggested order:** Basics → Piyush Garg crash course → 0 to 1 → Deep Dives → Distributed Systems → Walkthroughs, then the Low-Level Design track alongside.
 
 ---
 
