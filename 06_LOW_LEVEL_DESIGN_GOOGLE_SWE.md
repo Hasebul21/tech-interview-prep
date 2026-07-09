@@ -31,4 +31,4 @@
 
 `0 / 6` completed. Update as you go, or let your Markdown viewer tally the checkboxes. 🚀
 
-[⬅️ Back to all playlists](README_PLAYLISTS.md)
+[⬅️ Back to all playlists](00_START_HERE.md)

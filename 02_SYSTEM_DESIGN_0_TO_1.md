@@ -142,6 +142,6 @@
 
 `0 / 51` completed. Update the count as you go, or let your Markdown viewer tally the checkboxes for you. 🚀
 
-[⬅️ Back to all playlists](README_PLAYLISTS.md)
+[⬅️ Back to all playlists](00_START_HERE.md)
 
 <sub>Tracker generated for personal study use — titles & links only.</sub>
