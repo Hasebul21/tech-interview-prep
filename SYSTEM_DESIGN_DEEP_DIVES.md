@@ -18,21 +18,21 @@
 
 ## 🎬 Videos
 
-- [ ] **01.** [Kafka System Design Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=DU8o-OTeoCc&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **02.** [Redis Deep Dive w/ a Ex-Meta Senior Manager](https://www.youtube.com/watch?v=fmT5nlEkl3U&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **03.** [Networking Essentials for System Design Interviews w/ Ex Meta Senior Manager](https://www.youtube.com/watch?v=SHkbPm1Wrno&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **04.** [API Gateways in System Design Interviews w/ Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=7-6F3b14baA&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **05.** [DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index, and more!](https://www.youtube.com/watch?v=BHCSL_ZifI0&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **06.** [CAP Theorem in System Design Interviews](https://www.youtube.com/watch?v=VdrEq0cODu4&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **07.** [Elasticsearch Deep Dive w/ a Ex-Meta Senior Manager for System Design Interviews](https://www.youtube.com/watch?v=PuZvF2EyfBM&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **08.** [Consistent Hashing: Easy Explanation for System Design Interviews](https://www.youtube.com/watch?v=vccwdhfqIrI&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **09.** [DynamoDB Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=2X2SO3Y-af8&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **10.** [Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern](https://www.youtube.com/watch?v=DOFflggE_0Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **11.** [Data Structures for Big Data in Interviews - Bloom Filters, Count-Min Sketch, HyperLogLog](https://www.youtube.com/watch?v=IgyU0iFIoqM&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **12.** [Cassandra Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=TD3-INhm60Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **13.** [How do Time Series Databases Work?](https://www.youtube.com/watch?v=Qd76ZmfRs_Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **14.** [Proximity Search & Geospatial Indexes Explained](https://www.youtube.com/watch?v=dQXdSxn7d1g&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
-- [ ] **15.** [NA](https://www.youtube.com/watch?v=wu_0n_67tZY&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6)
+- [ ] **01.** [Kafka System Design Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=DU8o-OTeoCc&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **02.** [Redis Deep Dive w/ a Ex-Meta Senior Manager](https://www.youtube.com/watch?v=fmT5nlEkl3U&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **03.** [Networking Essentials for System Design Interviews w/ Ex Meta Senior Manager](https://www.youtube.com/watch?v=SHkbPm1Wrno&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **04.** [API Gateways in System Design Interviews w/ Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=7-6F3b14baA&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **05.** [DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index, and more!](https://www.youtube.com/watch?v=BHCSL_ZifI0&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **06.** [CAP Theorem in System Design Interviews](https://www.youtube.com/watch?v=VdrEq0cODu4&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **07.** [Elasticsearch Deep Dive w/ a Ex-Meta Senior Manager for System Design Interviews](https://www.youtube.com/watch?v=PuZvF2EyfBM&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **08.** [Consistent Hashing: Easy Explanation for System Design Interviews](https://www.youtube.com/watch?v=vccwdhfqIrI&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **09.** [DynamoDB Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=2X2SO3Y-af8&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **10.** [Distributed Transactions Explained: 2 Phase Commit vs Saga Pattern](https://www.youtube.com/watch?v=DOFflggE_0Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **11.** [Data Structures for Big Data in Interviews - Bloom Filters, Count-Min Sketch, HyperLogLog](https://www.youtube.com/watch?v=IgyU0iFIoqM&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **12.** [Cassandra Deep Dive w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=TD3-INhm60Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **13.** [How do Time Series Databases Work?](https://www.youtube.com/watch?v=Qd76ZmfRs_Q&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **14.** [Proximity Search & Geospatial Indexes Explained](https://www.youtube.com/watch?v=dQXdSxn7d1g&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
+- [ ] **15.** [🔒 Private video — unavailable](https://www.youtube.com/watch?v=wu_0n_67tZY&list=PL5q3E8eRUieUHnsz0rh0W6AzwdVJBwEK6) — 📺 Hello Interview
 
 ---
 

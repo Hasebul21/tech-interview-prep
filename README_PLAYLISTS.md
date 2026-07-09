@@ -10,20 +10,20 @@ Work top to bottom within each track.
 
 ## 🧠 Track 1 — System Design (beginner → advanced)
 
-| # | Playlist | Level | Videos | Tracker |
-|:-:|----------|-------|:------:|---------|
-| 1 | 🧱 System Design Basics | 🟢 Beginner | 10 | [Open](SYSTEM_DESIGN_BASICS.md) |
-| 2 | 🎯 Systems Design Interview: 0 to 1 (Ex-Google SWE) | 🟢→🟡 Beginner–Intermediate | 51 | [Open](SYSTEMS_DESIGN_PLAYLIST.md) |
-| 3 | 🤿 System Design Deep Dives (Ex-Meta) | 🟡 Intermediate | 15 | [Open](SYSTEM_DESIGN_DEEP_DIVES.md) |
-| 4 | 🛰️ Distributed Systems Deep Dives | 🔴 Advanced | 49 | [Open](DISTRIBUTED_SYSTEMS_DEEP_DIVES.md) |
-| 5 | 🏗️ System Design Walkthroughs (apply it) | 🔴 Advanced | 18 | [Open](SYSTEM_DESIGN_WALKTHROUGHS.md) |
+| # | Playlist | Channel | Level | Videos | Tracker |
+|:-:|----------|---------|-------|:------:|---------|
+| 1 | 🧱 System Design Basics | Hello Interview | 🟢 Beginner | 10 | [Open](SYSTEM_DESIGN_BASICS.md) |
+| 2 | 🎯 Systems Design Interview: 0 to 1 (Ex-Google SWE) | Jordan has no life | 🟢→🟡 Beginner–Intermediate | 51 | [Open](SYSTEMS_DESIGN_PLAYLIST.md) |
+| 3 | 🤿 System Design Deep Dives (Ex-Meta) | Hello Interview | 🟡 Intermediate | 15 | [Open](SYSTEM_DESIGN_DEEP_DIVES.md) |
+| 4 | 🛰️ Distributed Systems Deep Dives | Jordan has no life | 🔴 Advanced | 49 | [Open](DISTRIBUTED_SYSTEMS_DEEP_DIVES.md) |
+| 5 | 🏗️ System Design Walkthroughs (apply it) | Hello Interview | 🔴 Advanced | 18 | [Open](SYSTEM_DESIGN_WALKTHROUGHS.md) |
 
 ## 🧩 Track 2 — Low-Level / Object-Oriented Design (beginner → advanced)
 
-| # | Playlist | Level | Videos | Tracker |
-|:-:|----------|-------|:------:|---------|
-| 6 | 🎓 Low Level Design (Google SWE) | 🟢 Beginner | 6 | [Open](LOW_LEVEL_DESIGN_GOOGLE_SWE.md) |
-| 7 | 🧩 Low-Level Design Breakdowns (Ex-Meta) | 🟡→🔴 Intermediate–Advanced | 5 | [Open](LOW_LEVEL_DESIGN_BREAKDOWNS.md) |
+| # | Playlist | Channel | Level | Videos | Tracker |
+|:-:|----------|---------|-------|:------:|---------|
+| 6 | 🎓 Low Level Design (Google SWE) | Jordan has no life | 🟢 Beginner | 6 | [Open](LOW_LEVEL_DESIGN_GOOGLE_SWE.md) |
+| 7 | 🧩 Low-Level Design Breakdowns (Ex-Meta) | Hello Interview | 🟡→🔴 Intermediate–Advanced | 5 | [Open](LOW_LEVEL_DESIGN_BREAKDOWNS.md) |
 
 ---
 

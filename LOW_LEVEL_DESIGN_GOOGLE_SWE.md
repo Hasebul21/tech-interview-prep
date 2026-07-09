@@ -18,12 +18,12 @@
 
 ## 🎬 Videos
 
-- [ ] **01.** [TicTacToe \| Google Gigachad SWE Teaches Low Level Design Episode 1](https://www.youtube.com/watch?v=Mw0fHf7d-38&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
-- [ ] **02.** [Cache \| Google SWE Teaches Low Level Design Episode 2](https://www.youtube.com/watch?v=9wJgeze4esA&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
-- [ ] **03.** [Elevator System \| Google SWE Teaches Low Level Design Episode 3](https://www.youtube.com/watch?v=4OjHA-BcJhw&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
-- [ ] **04.** [Design A Parking Garage \| Google SWE Teaches Low Level Design Episode 4](https://www.youtube.com/watch?v=-TSwjzJB74k&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
-- [ ] **05.** [Design A Limit Order Book \| Google SWE Teaches Low Level Design Episode 5](https://www.youtube.com/watch?v=nmYx6tQxtSs&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
-- [ ] **06.** [Design An Air Traffic Controller \| Google SWE Teaches Low Level Design Episode 6](https://www.youtube.com/watch?v=1chGrWLoK5E&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc)
+- [ ] **01.** [TicTacToe \| Google Gigachad SWE Teaches Low Level Design Episode 1](https://www.youtube.com/watch?v=Mw0fHf7d-38&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
+- [ ] **02.** [Cache \| Google SWE Teaches Low Level Design Episode 2](https://www.youtube.com/watch?v=9wJgeze4esA&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
+- [ ] **03.** [Elevator System \| Google SWE Teaches Low Level Design Episode 3](https://www.youtube.com/watch?v=4OjHA-BcJhw&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
+- [ ] **04.** [Design A Parking Garage \| Google SWE Teaches Low Level Design Episode 4](https://www.youtube.com/watch?v=-TSwjzJB74k&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
+- [ ] **05.** [Design A Limit Order Book \| Google SWE Teaches Low Level Design Episode 5](https://www.youtube.com/watch?v=nmYx6tQxtSs&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
+- [ ] **06.** [Design An Air Traffic Controller \| Google SWE Teaches Low Level Design Episode 6](https://www.youtube.com/watch?v=1chGrWLoK5E&list=PLjTveVh7FakJWMQroIQhVxNxMZTl5l1Sc) — 📺 Jordan has no life
 
 ---
 

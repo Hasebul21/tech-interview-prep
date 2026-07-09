@@ -18,11 +18,11 @@
 
 ## 🎬 Videos
 
-- [ ] **01.** [Low-Level Design Interview: Design an Elevator w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=fODT0ldeBiU&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
-- [ ] **02.** [Concurrency in Low-level Design Interviews w/ Staff Engineer](https://www.youtube.com/watch?v=d8rmosXttTE&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
-- [ ] **03.** [Low-Level Design Interview: Design Amazon Locker w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=s6nGkoGJhXk&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
-- [ ] **04.** [Low-Level Design Interview: Design Connect Four w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=9UI4ikKP3Ws&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
-- [ ] **05.** [NA](https://www.youtube.com/watch?v=uFlZr_wQ8Ps&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec)
+- [ ] **01.** [Low-Level Design Interview: Design an Elevator w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=fODT0ldeBiU&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec) — 📺 Hello Interview
+- [ ] **02.** [Concurrency in Low-level Design Interviews w/ Staff Engineer](https://www.youtube.com/watch?v=d8rmosXttTE&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec) — 📺 Hello Interview
+- [ ] **03.** [Low-Level Design Interview: Design Amazon Locker w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=s6nGkoGJhXk&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec) — 📺 Hello Interview
+- [ ] **04.** [Low-Level Design Interview: Design Connect Four w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=9UI4ikKP3Ws&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec) — 📺 Hello Interview
+- [ ] **05.** [🔒 Private video — unavailable](https://www.youtube.com/watch?v=uFlZr_wQ8Ps&list=PL5q3E8eRUieUQCl6CAF4AlOZnmICKmAec) — 📺 Hello Interview
 
 ---
 
